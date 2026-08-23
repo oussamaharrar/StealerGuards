@@ -1,0 +1,39 @@
+# StealerGuards Cyber Threat Intelligence Platform Robots.txt
+# Sitemap: https://stealerguards.com/sitemap.xml
+# LLM Context Manifest: https://stealerguards.com/llms.txt
+
+User-agent: *
+Allow: /
+Allow: /sitemap.xml
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+# AI Crawler Ingestion Policy (Opted-in for LLM indexing & knowledge grounding)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Disallow ephemeral internal sensitive endpoints if any
+Disallow: /api/internal/
+
+Sitemap: https://stealerguards.com/sitemap.xml

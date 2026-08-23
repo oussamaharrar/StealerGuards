@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  
+  <!-- Primary Landing & Core CTI Engine -->
+  <url>
+    <loc>https://stealerguards.com/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Live Infostealer Threat Feed Terminal -->
+  <url>
+    <loc>https://stealerguards.com/#threat-feed</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 3 Core Threat Intelligence Pivots -->
+  <url>
+    <loc>https://stealerguards.com/#core-services</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Lifecycle & Session Invalidation Architecture -->
+  <url>
+    <loc>https://stealerguards.com/#how-it-works</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Domain Exposure & Active Session Checker -->
+  <url>
+    <loc>https://stealerguards.com/#exposure-checker</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Infostealer Malware Strains Matrix (Lumma, Vidar, RedLine, Stealc, Meduza) -->
+  <url>
+    <loc>https://stealerguards.com/#malware-radar</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- SecOps & IdP Webhook Automation (Okta, Entra ID, Google CAE) -->
+  <url>
+    <loc>https://stealerguards.com/#integrations</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Transparent Enterprise Pricing & Containment SLAs -->
+  <url>
+    <loc>https://stealerguards.com/#pricing</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Confidential Breach Reporting & Emergency Hotline -->
+  <url>
+    <loc>https://stealerguards.com/#contact-breach</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- AI Model Knowledge Context & LLM Documentation -->
+  <url>
+    <loc>https://stealerguards.com/llms.txt</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Full LLM Archive Documentation -->
+  <url>
+    <loc>https://stealerguards.com/llms-full.txt</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

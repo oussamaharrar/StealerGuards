@@ -1,0 +1,6 @@
+{
+  "name": "StealerGuards",
+  "description": "Enterprise-grade Cyber Threat Intelligence & Infostealer Post-Compromise Containment platform specializing in Telegram and Dark Web log monitoring, session cookie invalidation, and credential protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

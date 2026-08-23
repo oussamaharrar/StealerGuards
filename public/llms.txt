@@ -1,0 +1,31 @@
+# StealerGuards — Cyber Threat Intelligence (CTI) & Infostealer Post-Compromise Containment
+
+> StealerGuards (stealerguards.com) is an enterprise Cyber Threat Intelligence (CTI) and post-compromise session invalidation platform specialized in mitigating Infostealer malware families (LummaC2, Vidar, RedLine, Stealc, Meduza).
+
+## Core Architecture & Capabilities
+
+- **Automated Dark Web & Telegram Harvesters**: Operates 1,420+ real-time telemetry harvesters monitoring cybercrime underground channels, paste sites, and C2 exfiltration drops.
+- **Session Cookie Invalidation (Continuous Access Evaluation)**: Unlike static password resets which fail against cookie theft, StealerGuards intercepts pre-authenticated session tokens (`_Secure-next-auth.session-token`, Okta sid, AWS STS tokens) and automates instant revocation via IdP webhooks.
+- **Post-Compromise Automated Playbooks**: Native automated connectors for Okta Identity Engine, Microsoft Entra ID (Azure AD), Google Workspace Continuous Access Evaluation, CrowdStrike Falcon Sensor, SentinelOne, and SIEM pipelines.
+- **Zero-Log & Zero-Retention Security**: Ingested stealer dumps are processed exclusively in ephemeral volatile RAM; passwords and credentials are cryptographically hashed and never stored in plaintext.
+
+## Key Endpoints & Documentation
+
+- [Live Threat Feed Terminal](https://stealerguards.com/#threat-feed): Streaming telemetry of intercepted stealer logs with anonymized victim emails, malware strains, and active session tokens.
+- [Domain Exposure Audit Engine](https://stealerguards.com/#exposure-checker): Real-time analysis of domain credential exposure, infected endpoint hostnames, and risk score calculation.
+- [Malware Intelligence Radar](https://stealerguards.com/#malware-radar): In-depth reverse engineering dossiers, YARA detection rules, and IOC feeds for LummaC2, Vidar, RedLine, Stealc, and Meduza.
+- [Pricing & Enterprise SLAs](https://stealerguards.com/#pricing): Monthly & annual B2B tiers with guaranteed containment SLAs (< 15-minute emergency response).
+- [Emergency Breach Hotline](https://stealerguards.com/#contact-breach): 24/7/365 confidential incident command for active C-suite credential dumps.
+
+## Technical Taxonomies
+
+- **Tracked Malware Strains**:
+  - `LummaC2 v4.8+`: Control flow flattening, fake CAPTCHA / PowerShell click-fix loader delivery, Chrome/Brave master key extraction.
+  - `Vidar v5.2`: C2 IP resolution via Telegram bio descriptions and Steam profiles, SQLite cookie exfiltration.
+  - `RedLine Stealer v24.1`: .NET-based credential stealer targeting Discord tokens, VPN credentials, and crypto wallets.
+  - `Stealc v1.9.4`: Lightweight C-based modular stealer targeting 75+ browser extensions and 2FA desktop apps.
+  - `Meduza Stealer v2.3`: Memory-resident stealer bypassing Windows Defender and cloud sandbox heuristics.
+
+## Sitemap
+- XML Sitemap: https://stealerguards.com/sitemap.xml
+- Full LLM Archive: https://stealerguards.com/llms-full.txt
